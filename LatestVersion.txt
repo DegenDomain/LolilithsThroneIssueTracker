@@ -1,1 +1,1 @@
-_127=new Self fuck actions, fixed encyclopedia, fixed buying slaves, more fixes.
+_128=Fixed age appearance fuzzing out in tranform menus, and another bug regarding saving data
