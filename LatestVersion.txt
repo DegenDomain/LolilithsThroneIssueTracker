@@ -1,1 +1,1 @@
-_128=Fixed age appearance fuzzing out in tranform menus, and another bug regarding saving data
+_129=Fixed many of the enable x settings, and made minimum values for enchantment stability able to be 0
